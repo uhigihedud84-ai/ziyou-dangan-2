@@ -1,0 +1,51 @@
+自由档案第一批中文经典公版书清单（45本，全部EPUB）
+来源：Project Gutenberg（古登堡）中文公版书，作者均去世50年以上（最晚朱自清1948年逝世）
+下载日期：2026-12-29
+
+1. 《聊斋志异》 蒲松龄 1766 EPUB 840KB 文件:liaozhai-zhiyi.epub 来源:https://www.gutenberg.org/ebooks/51828
+2. 《儒林外史》 吴敬梓 1750 EPUB 355KB 文件:rulin-waishi.epub 来源:https://www.gutenberg.org/ebooks/24032
+3. 《老残游记》 刘鹗 1906 EPUB 215KB 文件:laocan-youji.epub 来源:https://www.gutenberg.org/ebooks/25124
+4. 《官场现形记》 李伯元 1903 EPUB 945KB 文件:guanchang-xianxingji.epub 来源:https://www.gutenberg.org/ebooks/24138
+5. 《二十年目睹之怪现状》 吴趼人 1906 EPUB 786KB 文件:ershinian-mudu.epub 来源:https://www.gutenberg.org/ebooks/24099
+6. 《孽海花》 曾朴 1905 EPUB 444KB 文件:niehaihua.epub 来源:https://www.gutenberg.org/ebooks/25128
+7. 《封神演义》 陆西星（传，旧题许仲琳） 明代 EPUB 917KB 文件:fengshen-yanyi.epub 来源:https://www.gutenberg.org/ebooks/23910
+8. 《镜花缘》 李汝珍 1828 EPUB 651KB 文件:jinghuayuan.epub 来源:https://www.gutenberg.org/ebooks/23818
+9. 《儿女英雄传》 文康 1878 EPUB 784KB 文件:ernv-yingxiongzhuan.epub 来源:https://www.gutenberg.org/ebooks/25327
+10. 《三侠五义》 石玉昆 1879 EPUB 749KB 文件:sanxia-wuyi.epub 来源:https://www.gutenberg.org/ebooks/25376
+11. 《西厢记》 王实甫 元代 EPUB 128KB 文件:xixiangji.epub 来源:https://www.gutenberg.org/ebooks/23906
+12. 《牡丹亭》 汤显祖 1598 EPUB 149KB 文件:mudanting.epub 来源:https://www.gutenberg.org/ebooks/23849
+13. 《桃花扇》 孔尚任 1699 EPUB 122KB 文件:taohuashan.epub 来源:https://www.gutenberg.org/ebooks/24234
+14. 《长生殿》 洪昇 1688 EPUB 61KB 文件:changshengdian.epub 来源:https://www.gutenberg.org/ebooks/52270
+15. 《史记》 司马迁 西汉 EPUB 980KB 文件:shiji.epub 来源:https://www.gutenberg.org/ebooks/24226
+16. 《论语》 孔子弟子 战国 EPUB 86KB 文件:lunyu.epub 来源:https://www.gutenberg.org/ebooks/23839
+17. 《孟子》 孟子 战国 EPUB 110KB 文件:mengzi.epub 来源:https://www.gutenberg.org/ebooks/24178
+18. 《老子》 李耳 先秦 EPUB 61KB 文件:laozi.epub 来源:https://www.gutenberg.org/ebooks/24039
+19. 《墨子》 墨子 战国 EPUB 186KB 文件:mozi.epub 来源:https://www.gutenberg.org/ebooks/24240
+20. 《孙子兵法》 孙武 春秋 EPUB 79KB 文件:sunzi-bingfa.epub 来源:https://www.gutenberg.org/ebooks/23864
+21. 《山海经》 佚名 先秦 EPUB 111KB 文件:shanhaijing.epub 来源:https://www.gutenberg.org/ebooks/25288
+22. 《诗经》 佚名 先秦 EPUB 120KB 文件:shijing.epub 来源:https://www.gutenberg.org/ebooks/23873
+23. 《世说新语》 刘义庆 南朝宋 EPUB 189KB 文件:shishuo-xinyu.epub 来源:https://www.gutenberg.org/ebooks/24047
+24. 《搜神记》 干宝 东晋 EPUB 178KB 文件:soushenji.epub 来源:https://www.gutenberg.org/ebooks/25362
+25. 《梦溪笔谈》 沈括 1088 EPUB 229KB 文件:mengxi-bitan.epub 来源:https://www.gutenberg.org/ebooks/27292
+26. 《日知录》 顾炎武 1670 EPUB 795KB 文件:rizhilu.epub 来源:https://www.gutenberg.org/ebooks/25262
+27. 《明夷待访录》 黄宗羲 1663 EPUB 105KB 文件:mingyi-daifanglu.epub 来源:https://www.gutenberg.org/ebooks/23855
+28. 《天工开物》 宋应星 1637 EPUB 160KB 文件:tiangong-kaiwu.epub 来源:https://www.gutenberg.org/ebooks/25273
+29. 《徐霞客游记》 徐霞客 明代 EPUB 1002KB 文件:xuxiake-youji.epub 来源:https://www.gutenberg.org/ebooks/23876
+30. 《古文观止》 吴乘权、吴大职 1695 EPUB 351KB 文件:guwen-guanzhi.epub 来源:https://www.gutenberg.org/ebooks/25225
+31. 《浮生六记》 沈复 1808 EPUB 116KB 文件:fusheng-liuji.epub 来源:https://www.gutenberg.org/ebooks/25192
+32. 《陶庵梦忆》 张岱 明末清初 EPUB 124KB 文件:tao-an-mengyi.epub 来源:https://www.gutenberg.org/ebooks/25401
+33. 《阅微草堂笔记》 纪昀 1798 EPUB 675KB 文件:yuewei-caotang-biji.epub 来源:https://www.gutenberg.org/ebooks/23817
+34. 《子不语》 袁枚 1788 EPUB 475KB 文件:zibuyu.epub 来源:https://www.gutenberg.org/ebooks/25245
+35. 《朝花夕拾》 鲁迅 1928 EPUB 110KB 文件:zhaohua-xishi.epub 来源:https://www.gutenberg.org/ebooks/25271
+36. 《野草》 鲁迅 1927 EPUB 78KB 文件:yecao.epub 来源:https://www.gutenberg.org/ebooks/25242
+37. 《欧游杂记》 朱自清 1934 EPUB 125KB 文件:ouyou-zaji.epub 来源:https://www.gutenberg.org/ebooks/24110
+38. 《人间词话》 王国维 1910 EPUB 86KB 文件:renjian-cihua.epub 来源:https://www.gutenberg.org/ebooks/24112
+39. 《文心雕龙》 刘勰 南朝梁 EPUB 152KB 文件:wenxin-diaolong.epub 来源:https://www.gutenberg.org/ebooks/23822
+40. 《李太白集》 李白 唐代 EPUB 92KB 文件:li-taibai-ji.epub 来源:https://www.gutenberg.org/ebooks/24169
+41. 《漱玉词》 李清照 宋代 EPUB 70KB 文件:shuyu-ci.epub 来源:https://www.gutenberg.org/ebooks/25367
+42. 《东坡乐府》 苏轼 宋代 EPUB 135KB 文件:dongpo-yuefu.epub 来源:https://www.gutenberg.org/ebooks/24028
+43. 《国语》 左丘明 春秋 EPUB 183KB 文件:guoyu.epub 来源:https://www.gutenberg.org/ebooks/23911
+44. 《左传》 左丘明 春秋 EPUB 379KB 文件:zuozhuan.epub 来源:https://www.gutenberg.org/ebooks/24136
+45. 《淮南子》 刘安 西汉 EPUB 299KB 文件:huainanzi.epub 来源:https://www.gutenberg.org/ebooks/24059
+
+合计45本，文件总大小 14.6MB
